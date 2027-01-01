@@ -16,6 +16,8 @@ Go to the Nether. New content starts more than 200 blocks from the middle, in ne
 
 Right-click an arena altar with enough Ember Shards (from shard ore, creatures, chests and piglins). Health grows with the number of players. The Pyre King asks for five other bosses first.
 
+At two thirds and one third of its health a boss raises a shield and calls servants. While the shield holds, the boss cannot be hurt, two rings of its own blocks circle it, and every few seconds one block is thrown at a player. Step off the flame ring to dodge it. Kill the servants to break the shield.
+
 Everyone who damages a boss also gets a [loot bag](personalloot.md) with 4 to 8 Ember Shards and 1 or 2 golden apples.
 
 | Boss | Ember Shards | Health | Trick |
