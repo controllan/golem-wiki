@@ -55,6 +55,18 @@ Everyone who damages a boss also gets a [loot bag](personalloot.md) with 4 to 8 
 
 **Ignaroth, the Crimson Dragon** rarely (1 in 20) answers her death. You can also collect four Crimson Shards, right-click one to forge the Crimson Egg and use the egg in the End. Winning gives the Crimson Fang, Dragonheart, Crimson Wings and Crimson Scales.
 
+He flies about 70% faster than the ender dragon. Three of his attacks can be dodged:
+
+| Attack | What happens | What to do |
+|---|---|---|
+| Fire breath | A stream of fire from his jaws that follows you slowly. | Run aside. |
+| Blood rain | Ground turns red, then blood pours on it. It hurts and withers. | Leave the red ground. |
+| Grabbing dive | He swoops at you, takes you in his jaws, carries you up and throws you at the ground, sometimes out over the void. | Step aside once he commits to the dive. Caught? Anyone hurting him enough (2% of his health) makes him let go. |
+
+Falling into the void loses your items, as usual.
+
+![Ignaroth flying, landed and diving](assets/img/voidreach-ignaroth.png)
+
 ## Lands and villages
 
 Chorus Wilds, Shardlands, Ashen Barrens, Glimmer Marsh, Rime Expanse and Crimson Scar. In End villages the Voidsmith sells armour and weapons, the Void Alchemist potions, the Curator rare items and the Journal, and the Chorus Farmer trades for shards.
