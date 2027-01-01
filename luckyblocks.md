@@ -14,9 +14,10 @@ Break a lucky block for a random surprise: loot, mobs, structures, traps.
 - Each of the 200 variants has its own loot table and recipe.
 - A **Jackpot Ticket** (right-click) redeems the jackpot table.
 - `/lucky world` takes you to a parkour **race world** with lanes of lucky blocks; the first to finish pulls everyone into an arena. Your inventory there is separate. `/lucky leave` goes back.
+- In the race world a broken lucky block stays broken, even after you die, until the world is reset. Fire and lava destroy nothing there, and mobs come only from lucky blocks and arena waves.
 - **Wishing wells**: stand on the plate or drop an item on it for a shower of loot (20 s cooldown).
 - Lucky blocks can also spawn naturally if the server turns that on.
-- Operators: `/lucky give <item|all> [count]`, `/lucky reload`.
+- Operators: `/lucky give <item|all> [count]`, `/lucky reload`, `/lucky world reset` (generates a fresh race world).
 
 ## Lucky items
 
