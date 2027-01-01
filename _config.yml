@@ -1,0 +1,6 @@
+title: Golem plugin wiki
+theme: jekyll-theme-primer
+exclude:
+  - README.md
+plugins:
+  - jekyll-relative-links
