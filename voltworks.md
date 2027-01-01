@@ -8,7 +8,7 @@ title: Voltworks (technology)
 
 A technology mod in vanilla style: ore processing, power, pipes, reactors and powered gear, about 1,200 items.
 
-**Every recipe is in the in-game guide:** `/vw` opens it, `/vw guide <name>` searches, right-click an item to see its uses.
+**Every recipe is in the in-game guide:** `/vw` opens it, `/vw guide <name>` searches, right-click an item to see its uses. They are also in `/recipes`.
 
 ## Getting started
 
