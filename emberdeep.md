@@ -16,6 +16,8 @@ Go to the Nether. New content starts more than 200 blocks from the middle, in ne
 
 Right-click an arena altar with enough Ember Shards (from shard ore, creatures, chests and piglins). Health grows with the number of players. The Pyre King asks for five other bosses first.
 
+Everyone who damages a boss also gets a [loot bag](personalloot.md) with 4 to 8 Ember Shards and 1 or 2 golden apples.
+
 | Boss | Ember Shards | Health | Trick |
 |---|---|---|---|
 | Gorlath, the Magma Tusk | 8 | 5800 | standing still sets the ground alight |

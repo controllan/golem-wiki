@@ -16,6 +16,8 @@ Explore deep ocean; cities rise when a player comes near. A **Sea Compass** or `
 
 Each city's king can be beaten once; the compass then points to the next city.
 
+Everyone who damages a boss also gets a [loot bag](personalloot.md) with 2 to 4 Abyss Pearls, 6 to 12 Atlantean Coins and 1 or 2 golden apples.
+
 | Boss | Health | How to beat it |
 |---|---|---|
 | Karkinos, the Gate Colossus | 6000 | Arena altar, north-west of the city. Get out of the ring when it slams, run from the dust when it burrows, and kill its brood at half health. |
