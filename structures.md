@@ -52,6 +52,6 @@ Found in deserts and badlands (`great_pyramid`). It is about 60 blocks wide, wit
 | Cistern | `cistern` | drowned halls under a dry well |
 | Mine | `mine` | headframe, timbered tunnels, quarries, ore |
 
-Each one is entered by a ladder shaft and has two levels. The upper halls are different every time. Look for the great stair: it leads down to the second level and a final room with the best chests.
+Each one lies deep underground, is entered by a ladder shaft and has two levels. The upper halls are different every time. Look for the great stair: it leads down to the second level and a final room with the best chests.
 
 ![Dungeons](assets/img/structures-dungeons.png)
