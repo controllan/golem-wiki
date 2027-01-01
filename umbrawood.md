@@ -33,6 +33,9 @@ Umbral Shards come from ore and creatures. Right-click a boss altar to start; it
 | 9 | The Star Eater | Starfall Glade | 4977 | Floats out of reach until its fallen star is smashed | Star Shard |
 | 10 | Nyxara, the Umbral Sovereign | Umbral Chasm | 5460 | Keep the braziers lit while she snuffs them | Eclipse, Blade of the Sovereign |
 
+### Moves to watch for
+
+- **The Amethyst Colossus, Geode Barrage:** it tears blocks up and hurls them at marked spots. Step off the mark; no block in the world is damaged.
 
 ## Creatures
 
