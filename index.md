@@ -20,7 +20,7 @@ Overworld → Halcyon Isles or Umbrawood → Nether or Atlantis → End → Deep
 | [Tidefall](tidefall.md) | Atlantis, 3 bosses, underwater redstone |
 | [Voidreach](voidreach.md) | End lands, 4 bosses and the Crimson Dragon |
 | [The Hushdeep](hushdeep.md) | A deeper Deep Dark, 4 bosses |
-| [Overworld structures](structures.md) | Castles, towers, villages, a great pyramid, big dungeons |
+| [Overworld structures](structures.md) | Castles, towers, villages, a great pyramid, big dungeons, a bomb goblin boss |
 | [Wildlife](wildlife.md) | 44 animals |
 
 ## Items and systems

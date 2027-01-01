@@ -33,6 +33,10 @@ Sky Shards come from ore and creatures. Right-click a boss altar to start; it as
 | 9 | Vesper, the Moth Matriarch | Duskmarches | 4977 | Light a lantern to draw her in | Duskwing Fan |
 | 10 | Aurelion, the Fallen Sun King | Dawnruin Heights | 5460 | Strike his sun orbs back; three break his guard | Eternity's Edge |
 
+### Moves to watch for
+
+- **The Prism Sentinel, Prism Lasers:** a red beam follows each player, then turns solid and locks. Move out of its line before it fires; a hit is very heavy.
+- **Orrok, Eye of the Storm:** a tornado of blocks rises round him and moves with him for a few seconds. It throws you back in if you try to leave, and debris falls on marked spots inside.
 
 ## Creatures
 

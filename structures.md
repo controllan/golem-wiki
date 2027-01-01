@@ -35,6 +35,18 @@ Castles, towers, villages, a great pyramid, dungeons and mines built from vanill
 ![More buildings](assets/img/structures-more-buildings.png)
 ![Castle and lost village](assets/img/structures-castle-and-village.png)
 
+## Fizzwick, the Bomb Goblin
+
+![Fizzwick, the Bomb Goblin](assets/img/structures-bomb-goblin.png)
+
+A boss you call out yourself. Place a block of TNT anywhere in the overworld and right-click it with a gold ingot; both are used up.
+
+- He throws dynamite at everyone, scatters grenades, rolls a powder keg at you and lobs one big bomb.
+- He leaps away when you get close and leaves a grenade behind.
+- Below a third of his health he rains dynamite all around.
+- Every blast is marked on the ground first. Bombs hurt players and break no blocks.
+- He drops gunpowder, TNT, gold ingots, emeralds and diamonds. He leaves if nobody stays within 30 blocks for 15 seconds.
+
 ## Great pyramid
 
 Found in deserts and badlands (`great_pyramid`). It is about 60 blocks wide, with three floors of maze inside. Enter from the south side and climb the ladders to reach the burial chamber near the top. Husk spawners and chests wait in the dead ends.
