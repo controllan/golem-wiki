@@ -16,6 +16,8 @@ Beat the Ender Dragon, then go through an end gateway. New content starts more t
 
 Right-click an arena altar with enough Void Shards (from shard ore, creatures and chests). Health grows with the number of players. From the second phase, jump the rolling rings and leave the marked circles.
 
+Everyone who damages a boss also gets a [loot bag](personalloot.md) with 4 to 8 Void Shards (the Crimson Dragon: Crimson Scales) and 1 or 2 golden apples.
+
 | Boss | Void Shards | Health | Relic | About |
 |---|---|---|---|---|
 | Vael, the Chorus Tyrant | 8 | 11500 | Chorus Staff | A grove that learned to hate. |

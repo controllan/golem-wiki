@@ -18,6 +18,8 @@ A deeper Deep Dark for players who have finished the End.
 
 Offer Hush Shards at a boss altar. Two waves come first. Each boss can only be hurt once its trial is solved. The Unspoken only wakes for players who have beaten the other three.
 
+Everyone who damages a boss also gets a [loot bag](personalloot.md) with 4 to 8 Hush Shards and 1 or 2 golden apples.
+
 | Boss | Hush Shards | Health | How to beat it | Relic |
 |---|---|---|---|---|
 | Ossric, the Bell Keeper | 16 | 16000 | Ring the bells in the order he calls. Never the cracked one. Great bells fall. Leave the gold rings. | Toll of Ossric |
