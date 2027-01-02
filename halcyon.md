@@ -16,6 +16,10 @@ A dimension of floating islands: 20 lands, custom creatures, ten bosses.
 
 On your first visit you get a **Cloudfeather** (right-click to leap and drift down) and the **Skyfarer's Journal**. Falling off the isles drops you slowly out of the overworld sky.
 
+## Ruined portals
+
+Broken glowstone doorways float 30 to 60 blocks above the ground in the overworld, each on a small island of its own, about one in every 450 by 450 blocks. The chest beside it holds glowstone, glowstone dust and water buckets: enough to fill the gaps in the frame and wake it. They appear only in newly explored land.
+
 ## Bosses
 
 Sky Shards come from ore and creatures. Right-click a boss altar to start; it asks for shards and for the boss before it. The last five bosses are beyond 900 blocks and also ask for Star Fragments.
