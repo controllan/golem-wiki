@@ -6,7 +6,7 @@ title: Trinkets (accessories)
 
 [All plugins](index.md)
 
-Worn accessories: a row of nine slots, over eighty accessories to find and combine, random modifiers, tools and the Gearwright.
+Worn accessories: a row of nine slots, over eighty accessories to find and combine, 31 potions, random modifiers, tools and the Gearwright.
 
 ## How it works
 
@@ -15,6 +15,8 @@ Worn accessories: a row of nine slots, over eighty accessories to find and combi
 - **Jumps:** press jump again in the air. **Dash:** double-tap sneak. **Float** and **climb:** hold sneak.
 
 ## Accessories
+
+Accessories are the rarer find: fewer than half of loot chests hold one.
 
 |  | Name | Effect | How to get it | Flavour |
 |---|---|---|---|---|
@@ -119,6 +121,50 @@ Right-click to use; sneak when aiming at a block.
 | <img src="assets/icons/trinkets/dragon_hook.png" width="32" alt=""> | Sky Grapple | Longer pull, higher flight. | Chests: End. Drops from: Warden |
 | <img src="assets/icons/trinkets/umbrella.png" width="32" alt=""> | Umbrella | Hold it and drift down. | Crafted: `www` / `·s·` / `·s·` (s = Stick, w = Red Wool) |
 | <img src="assets/icons/trinkets/gearwright_bell.png" width="32" alt=""> | Gearwright's Bell | Right click to call a Gearwright, or a bed to move him into that house. | Crafted: `·g·` / `grg` / `iii` (g = Gold Ingot, i = Iron Ingot, r = Redstone). Chests: village |
+
+## Potions
+
+Potions are common: 80% of loot chests and barrels hold some. Monsters, bosses,
+fishing and the wandering trader give them too, and you can craft every one.
+Drink to use. Boosts end on death. Healing potions have a 45 second wait.
+
+- **Wormhole Potion:** right click, pick a player from the menu. They press
+  **Accept** or **Deny** in chat, and the potion is used only if they accept.
+- **Spelunker Potion:** ores within 28 blocks shine through the rock, and only
+  you see it.
+
+|  | Potion | Effect | Lasts | Craft (with a Glass Bottle, makes 2) |
+|---|---|---|---|---|
+| <img src="assets/icons/trinkets/recall_potion.png" width="32" alt=""> | Recall Potion | Drink: you are home. | at once | Ender Pearl + Lapis Lazuli |
+| <img src="assets/icons/trinkets/wormhole_potion.png" width="32" alt=""> | Wormhole Potion | Right click: travel to another player, if they accept. | at once | Ender Pearl + Amethyst Shard |
+| <img src="assets/icons/trinkets/spelunker_potion.png" width="32" alt=""> | Spelunker Potion | Ores within 28 blocks shine through the rock. | 5 min | Gold Ingot + Glow Ink Sac |
+| <img src="assets/icons/trinkets/lesser_healing_potion.png" width="32" alt=""> | Lesser Healing Potion | Drink: 4 hearts back at once. | at once | Glistering Melon Slice + Apple |
+| <img src="assets/icons/trinkets/greater_healing_potion.png" width="32" alt=""> | Greater Healing Potion | Drink: 10 hearts back at once. | at once | Glistering Melon Slice + Golden Apple |
+| <img src="assets/icons/trinkets/regeneration_potion.png" width="32" alt=""> | Regeneration Potion | Wounds close by themselves. +10 regeneration | 8 min | Brown Mushroom + Sweet Berries |
+| <img src="assets/icons/trinkets/ironhide_potion.png" width="32" alt=""> | Ironhide Potion | Skin like plate. +4 defense | 8 min | Iron Ingot + Cobbled Deepslate |
+| <img src="assets/icons/trinkets/endurance_potion.png" width="32" alt=""> | Endurance Potion | Some blows miss. +10% dodge | 8 min | Iron Ingot + Phantom Membrane |
+| <img src="assets/icons/trinkets/lifeforce_potion.png" width="32" alt=""> | Lifeforce Potion | More life to lose. +8 health | 8 min | Golden Carrot + Red Mushroom |
+| <img src="assets/icons/trinkets/titan_potion.png" width="32" alt=""> | Titan Potion | Hard to push about. +50% knockback resistance | 8 min | Iron Ingot + Slime Ball |
+| <img src="assets/icons/trinkets/thorns_potion.png" width="32" alt=""> | Thorns Potion | Attackers prick themselves. +35% thorns | 8 min | Cactus + Bone |
+| <img src="assets/icons/trinkets/wrath_potion.png" width="32" alt=""> | Wrath Potion | Hit harder. +15% melee damage | 8 min | Blaze Powder + Rotten Flesh |
+| <img src="assets/icons/trinkets/archery_potion.png" width="32" alt=""> | Archery Potion | Arrows strike harder. +20% ranged damage | 8 min | Arrow + Spider Eye |
+| <img src="assets/icons/trinkets/rage_potion.png" width="32" alt=""> | Rage Potion | More blows land true. +10% critical chance | 8 min | Blaze Powder + Gunpowder |
+| <img src="assets/icons/trinkets/fury_potion.png" width="32" alt=""> | Fury Potion | Swing faster. +20% attack speed | 8 min | Sugar + Redstone |
+| <img src="assets/icons/trinkets/bloodthirst_potion.png" width="32" alt=""> | Bloodthirst Potion | Wounds you deal mend yours. +5% life steal | 8 min | Spider Eye + Redstone |
+| <img src="assets/icons/trinkets/inferno_potion.png" width="32" alt=""> | Inferno Potion | Hits set foes alight. | 8 min | Magma Cream + Flint |
+| <img src="assets/icons/trinkets/swiftness_potion.png" width="32" alt=""> | Swiftness Potion | Run faster. +25% speed | 8 min | Sugar + Feather |
+| <img src="assets/icons/trinkets/updraft_potion.png" width="32" alt=""> | Updraft Potion | One more jump, in mid air. +1 air jumps | 8 min | Feather + Gunpowder |
+| <img src="assets/icons/trinkets/featherfall_potion.png" width="32" alt=""> | Featherfall Potion | Fall like a feather. | 8 min | Feather + Dandelion |
+| <img src="assets/icons/trinkets/flipper_potion.png" width="32" alt=""> | Flipper Potion | Swim like a fish. +40% swim speed | 8 min | Kelp + Prismarine Shard |
+| <img src="assets/icons/trinkets/gills_potion.png" width="32" alt=""> | Gills Potion | Breathe under water. | 8 min | Kelp + Ink Sac |
+| <img src="assets/icons/trinkets/obsidian_skin_potion.png" width="32" alt=""> | Obsidian Skin Potion | Fire cannot touch you. | 8 min | Obsidian + Magma Cream |
+| <img src="assets/icons/trinkets/night_owl_potion.png" width="32" alt=""> | Night Owl Potion | See in the dark. | 8 min | Glow Berries + Carrot |
+| <img src="assets/icons/trinkets/hunter_potion.png" width="32" alt=""> | Hunter Potion | Monsters nearby glow. | 5 min | Carrot + Spider Eye |
+| <img src="assets/icons/trinkets/mining_potion.png" width="32" alt=""> | Mining Potion | Dig faster. +30% mining speed | 8 min | Coal + Copper Ingot |
+| <img src="assets/icons/trinkets/builder_potion.png" width="32" alt=""> | Builder Potion | Reach further. +2 reach | 8 min | Clay Ball + Moss Block |
+| <img src="assets/icons/trinkets/magnet_potion.png" width="32" alt=""> | Magnet Potion | Dropped things come to you. 6 blocks item magnet | 8 min | Iron Ingot + Redstone |
+| <img src="assets/icons/trinkets/luck_potion.png" width="32" alt=""> | Luck Potion | Fortune leans your way. +2 luck | 8 min | Emerald + Lapis Lazuli |
+| <img src="assets/icons/trinkets/wisdom_potion.png" width="32" alt=""> | Wisdom Potion | Learn faster. +25% experience | 8 min | Lapis Lazuli + Bone Meal |
 
 ## Modifiers
 
