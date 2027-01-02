@@ -6,7 +6,7 @@ title: Trinkets (accessories)
 
 [All plugins](index.md)
 
-Worn accessories: a row of nine slots, over eighty accessories to find and combine, 31 potions, random modifiers, tools and the Gearwright.
+Worn accessories: a row of nine slots, over eighty accessories to find and combine, 30 potions, random modifiers, tools and the Gearwright.
 
 ## How it works
 
